@@ -205,3 +205,16 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+---
+
+# 5) `.gitignore`
+
+```gitignore
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.DS_Store
